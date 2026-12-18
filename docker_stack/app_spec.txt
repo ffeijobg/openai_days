@@ -1,0 +1,1 @@
+I need a full web stack for 'my-app' with three services: a 'web' service (Python/Flask, depends on db and cache), a 'db' service (Postgres, use 'POSTGRES_PASSWORD=supersecret'), and a 'cache' service (Redis).
