@@ -6,12 +6,16 @@ A set of small Python modules that call the OpenAI Chat Completions API with par
 
 | Module | Script | What it does |
 |---|---|---|
+| [Ansible Pipeline](ansible_pipeline/README.md) | `ansible_pipeline/ansible_pipeline.py` | Generates an Ansible playbook from a task description, then has an ansible-lint persona return the problems it finds as JSON. |
 | [Bug Clarifier](bug_clarifier/README.md) | `bug_clarifier/bug_clarifier.py` | Rewrites a vague bug report into a clear, actionable summary. |
 | [Travel Guide Chatbot](chatbot/README.md) | `chatbot/chatbot.py` | Role-play chatbot that greets the user as a friendly travel guide and asks where they want to go. |
+| [CI Pipeline](ci_pipeline/README.md) | `ci_pipeline/ci_pipeline.py` | Converts a `build.sh` script into a GitHub Actions workflow, adds dependency caching, then writes a one-line conventional commit message for the change. |
 | [Code Commenter](commenter/README.md) | `commenter/commenter.py` | Generates a one-line comment or docstring for a code snippet. |
 | [Commit Generator](commit_generator/README.md) | `commit_generator/commit_generator.py` | Generates a one-line commit message (`feat`, `fix` or `docs`) from a description of changes. |
 | [Bullet Converter](converter/README.md) | `converter/converter.py` | Converts a paragraph into short, meaningful bullet points. |
+| [Docker Stack](docker_stack/README.md) | `docker_stack/docker_stack.py` | Generates a `docker-compose.yml` from an application spec, then has a network engineer explain in one paragraph how the web service reaches the db service. |
 | [Haiku Generator](haiku_generator/README.md) | `haiku_generator/haiku_generator.py` | Generates a 5-7-5 haiku about a given topic. |
+| [Incident Pipeline](incident_pipeline/README.md) | `incident_pipeline/incident_pipeline.py` | Parses a Prometheus alert into a service and symptom, looks up the service's dependencies, then writes a step-by-step incident response playbook in Markdown. |
 | [K8s Optimizer](k8s_optimizer/README.md) | `k8s_optimizer/k8s_optimizer.py` | Right-sizes a throttling Kubernetes deployment from a Prometheus alert (P99 + 100m CPU, P99 + 50Mi memory), then writes a one-line conventional commit message for the change. |
 | [Log Analyzer](log_analyzer/README.md) | `log_analyzer/log_analyzer.py` | Audits an application log and summarizes its `[CRITICAL]` entries: error type and immediate impact. |
 | [Micro Config Builder](micro_config_builder/README.md) | `micro_config_builder/config_builder.py` | Generates a Kubernetes Deployment YAML file for nginx and checks that it is syntactically valid YAML. |
@@ -22,6 +26,7 @@ A set of small Python modules that call the OpenAI Chat Completions API with par
 | [Quiz Generator](structured_quiz/README.md) | `structured_quiz/quiz_generator.py` | Generates one multiple-choice question on a topic, as a JSON array. |
 | [Summarizer](summarizer/README.md) | `summarizer/summarizer.py` | Summarizes a paragraph into a single line. |
 | [SEO Tag Generator](tag_generator/README.md) | `tag_generator/tag_generator.py` | Generates a short product title and ten SEO keywords in a given tone. |
+| [Terraform Auditor](tf_auditor/README.md) | `tf_auditor/tf_auditor.py` | Scans a Terraform file for security and cost issues, then rewrites the whole file to fix them and saves it as `fixed_main.tf`. |
 | [Translator](translator/README.md) | `translator/translator.py` | Translates English text into a target language (run for Spanish and French). |
 
 ## Setup
