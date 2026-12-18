@@ -1,0 +1,5 @@
+ALERT: P99 Latency High
+STATUS: FIRING
+SERVICE: checkout-service
+SYMPTOM: 5% of requests are taking > 3s.
+DETAILS: This is affecting all customers.
